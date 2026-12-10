@@ -11,7 +11,7 @@ import jsoftware.com.jutil.db.model.JDBObject;
  * @author juan-campos
  * @param <T>
  */
-public interface LocalSession<T extends JDBObject> {
+public interface LocalSession<T> {
 
     boolean isOpen();
 
